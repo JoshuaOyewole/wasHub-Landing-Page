@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.basktek.washub_app",
+      "sha256_cert_fingerprints": [
+        "DB:DD:E2:50:A5:C1:91:28:E4:72:A8:F9:59:C6:EC:F6:DC:56:70:2B:73:0A:0F:75:B8:16:27:4C:B0:6C:70:BB"
+      ]
+    }
+  }
+]
